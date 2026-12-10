@@ -16,7 +16,7 @@
 import * as readline from 'node:readline';
 
 // ---- tunables (swept offline on the practice window; values below are the pick) ----
-const FAST = 12; // fast SMA length, in 15-min candles (3h)
+const FAST = 16; // fast SMA length, in 15-min candles (4h)
 const SLOW = 48; // slow SMA length, in 15-min candles (12h)
 const ENTER_BP = 50; // enter long when fast exceeds slow by this, in basis points
 const EXIT_BP = 10; // exit when fast falls below slow by this, in basis points
